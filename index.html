@@ -23,22 +23,39 @@
     }
 
     .icon{
-        text-align: right;
-       
-        
+        text-align: right;   
     }
+    .jobs{
+      text-align: right;
+    }
+    .no-jobs{
+      text-align: center;
+      
+     
+    }
+    .img {
+      margin: auto;
+      
+    }
+    .title {
+      font-size: 30px;
+    }
+    .available {
+      font-size: 20px;
+    }
+    
 </style>
 
 
 </head>
-<body class="min-h-screen max-w-[992px] mx-auto bg-green-50">
+<body class="min-h-screen max-w-7xl mx-auto bg-green-50 px-2 sm:px-6">
     
 
-    <div>
-            <h1 class="font-bold py-10">Job Application Tracker</h1>
+    <div class="py-4 px-4">
+            <h1 class="title font-bold py-10">Job Application Tracker</h1>
         </div>
 
-    <section class="grid grid-cols-3 gap-5">
+    <section class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-5 px-4">
         <div class="card bg-base-100 shadow">
             <div class="card-body">
               <h2 class="card-title">Total</h2>
@@ -63,13 +80,16 @@
 
 
 
-    <section class="py-4">
-        <h2 class="font-bold">Available Jobs</h2>
-        <div class="py-5">
-            <button class="btn btn-primary btn-sm">All</button>
-            <button class="btn btn-base-100 btn-sm">Interview</button>
-            <button class="btn btn-base-100 btn-sm">Rejected</button>
-        </div>
+    <div class="py-4 px-4">
+
+      <h2 class="available font-bold">Available Jobs</h2>
+      <p class="jobs" id="job-count">0 jobs</p>
+      <div class="py-5 px-4 flex flex-wrap gap-2">
+             <button id="tab-all" class="btn btn-primary btn-sm">All</button>
+             <button id="tab-interview" class="btn btn-base-100 btn-sm">Interview</button>
+             <button id="tab-rejected" class="btn btn-base-100 btn-sm">Rejected</button>
+       </div>
+
 
 
 
@@ -80,14 +100,15 @@
           <h2 class="card-title">Mobile First Corp</h2>
           
           <p class="text-sm text-gray-500">React Native Developer</p>
-          <span class="icon"><i class="fa-regular fa-trash-can"></i></span>
+          
+          <span class="icon cursor-pointer"><i class="fa-regular fa-trash-can"></i></span>
 
           <p class="text-gray-500">Remote • Full-time • $130,000 - $175,000</p>
           
 
           <div>
             
-            <button class="btn btn-primary-content-500 btn-sm">Not Applied</button>
+            <button class="btn btn-base-300 btn-sm">Not Applied</button>
           </div>
           <p class="text-gray-500">Build cross-platform mobile applications using React Native. Work on products used by millions of users worldwide.</p>
            <div class="card-actions justify-start mt-4">
@@ -99,222 +120,254 @@
 
 
 
-    </section>
+    </div>
 
-<!-- 2nd  -->
 
-    <section class="py-4">
-     
+
+    <div class="py-4 px-4">
+
         <div class="card bg-base-100 shadow-lg">
             
           <div class="card-body">
             
-          <h2 class="card-title">Mobile First Corp</h2>
+          <h2 class="card-title">TechNova Solutions</h2>
           
-          <p class="text-sm text-gray-500">React Native Developer</p>
-          <span class="icon"><i class="fa-regular fa-trash-can"></i></span>
+          <p class="text-sm text-gray-500">Frontend Developer</p>
+          
+          <span class="icon cursor-pointer"><i class="fa-regular fa-trash-can"></i></span>
 
-          <p class="text-gray-500">Remote • Full-time • $130,000 - $175,000</p>
+          <p class="text-gray-500">Remote • Full-time • $90,000 - $120,000</p>
           
 
           <div>
             
-            <button class="btn btn-primary-content-500 btn-sm">Not Applied</button>
+            <button class="btn btn-base-300 btn-sm">Not Applied</button>
           </div>
-          <p class="text-gray-500">Build cross-platform mobile applications using React Native. Work on products used by millions of users worldwide.</p>
+          <p class="text-gray-500">Develop modern, responsive web applications using React and Tailwind CSS. Collaborate with designers and backend teams to deliver high-quality user experiences.</p>
            <div class="card-actions justify-start mt-4">
            <button class=" btn border-green-500 btn-sm"><span class="text-green-500">Interview</span></button>
             <button class="btn border-red-500 btn-sm"><span class="text-red-500">Rejected</span></button>
          </div>
          </div>
        </div>
-    </section>
-    <section class="py-4">
-     
+
+
+
+    </div>
+
+
+    <div class="py-4 px-4">
+
         <div class="card bg-base-100 shadow-lg">
             
           <div class="card-body">
             
-          <h2 class="card-title">Mobile First Corp</h2>
+          <h2 class="card-title">CloudBridge Inc.</h2>
           
-          <p class="text-sm text-gray-500">React Native Developer</p>
-          <span class="icon"><i class="fa-regular fa-trash-can"></i></span>
+          <p class="text-sm text-gray-500">Backend Developer</p>
+          
+          <span class="icon cursor-pointer"><i class="fa-regular fa-trash-can"></i></span>
 
-          <p class="text-gray-500">Remote • Full-time • $130,000 - $175,000</p>
+          <p class="text-gray-500">Remote • Full-time • $110,000 - $145,000</p>
           
 
           <div>
             
-            <button class="btn btn-primary-content-500 btn-sm">Not Applied</button>
+            <button class="btn btn-base-300 btn-sm">Not Applied</button>
           </div>
-          <p class="text-gray-500">Build cross-platform mobile applications using React Native. Work on products used by millions of users worldwide.</p>
+          <p class="text-gray-500">Build scalable REST APIs using Node.js and Express. Work with cloud infrastructure and optimize database performance for high-traffic systems.</p>
            <div class="card-actions justify-start mt-4">
            <button class=" btn border-green-500 btn-sm"><span class="text-green-500">Interview</span></button>
             <button class="btn border-red-500 btn-sm"><span class="text-red-500">Rejected</span></button>
          </div>
          </div>
        </div>
-    </section>
-    <section class="py-4">
-     
+
+
+
+    </div>
+
+
+    <div class="py-4 px-4">
+
         <div class="card bg-base-100 shadow-lg">
             
           <div class="card-body">
             
-          <h2 class="card-title">Mobile First Corp</h2>
+          <h2 class="card-title">NextGen Apps Ltd.</h2>
           
-          <p class="text-sm text-gray-500">React Native Developer</p>
-          <span class="icon"><i class="fa-regular fa-trash-can"></i></span>
+          <p class="text-sm text-gray-500">Flutter Developer</p>
+          
+          <span class="icon cursor-pointer"><i class="fa-regular fa-trash-can"></i></span>
 
-          <p class="text-gray-500">Remote • Full-time • $130,000 - $175,000</p>
+          <p class="text-gray-500">Remote • Full-time • $85,000 - $115,000</p>
           
 
           <div>
             
-            <button class="btn btn-primary-content-500 btn-sm">Not Applied</button>
+            <button class="btn btn-base-300 btn-sm">Not Applied</button>
           </div>
-          <p class="text-gray-500">Build cross-platform mobile applications using React Native. Work on products used by millions of users worldwide.</p>
+          <p class="text-gray-500">Create cross-platform mobile apps using Flutter. Focus on performance, UI consistency, and smooth user experience across Android and iOS.</p>
            <div class="card-actions justify-start mt-4">
            <button class=" btn border-green-500 btn-sm"><span class="text-green-500">Interview</span></button>
             <button class="btn border-red-500 btn-sm"><span class="text-red-500">Rejected</span></button>
          </div>
          </div>
        </div>
-    </section>
-    <section class="py-4">
-     
+
+
+
+    </div>
+
+
+    <div class="py-4 px-4">
+
         <div class="card bg-base-100 shadow-lg">
             
           <div class="card-body">
             
-          <h2 class="card-title">Mobile First Corp</h2>
+          <h2 class="card-title">DataSpark Analytics</h2>
           
-          <p class="text-sm text-gray-500">React Native Developer</p>
-          <span class="icon"><i class="fa-regular fa-trash-can"></i></span>
+          <p class="text-sm text-gray-500">Data Analyst</p>
+          
+          <span class="icon cursor-pointer"><i class="fa-regular fa-trash-can"></i></span>
 
-          <p class="text-gray-500">Remote • Full-time • $130,000 - $175,000</p>
+          <p class="text-gray-500">Hybrid • Full-time • $75,000 - $105,000</p>
           
 
           <div>
             
-            <button class="btn btn-primary-content-500 btn-sm">Not Applied</button>
+            <button class="btn btn-base-300 btn-sm">Not Applied</button>
           </div>
-          <p class="text-gray-500">Build cross-platform mobile applications using React Native. Work on products used by millions of users worldwide.</p>
+          <p class="text-gray-500">Analyze large datasets and generate actionable insights. Work with SQL, Excel, and visualization tools to support business decisions.</p>
            <div class="card-actions justify-start mt-4">
            <button class=" btn border-green-500 btn-sm"><span class="text-green-500">Interview</span></button>
             <button class="btn border-red-500 btn-sm"><span class="text-red-500">Rejected</span></button>
          </div>
          </div>
        </div>
-    </section>
-    <section class="py-4">
-     
+
+
+
+    </div>
+
+
+    <div class="py-4 px-4">
+
         <div class="card bg-base-100 shadow-lg">
             
           <div class="card-body">
             
-          <h2 class="card-title">Mobile First Corp</h2>
+          <h2 class="card-title">CyberShield Security</h2>
           
-          <p class="text-sm text-gray-500">React Native Developer</p>
-          <span class="icon"><i class="fa-regular fa-trash-can"></i></span>
+          <p class="text-sm text-gray-500">Cybersecurity Engineer</p>
+          
+          <span class="icon cursor-pointer"><i class="fa-regular fa-trash-can"></i></span>
 
-          <p class="text-gray-500">Remote • Full-time • $130,000 - $175,000</p>
+          <p class="text-gray-500">Remote • Full-time • $120,000 - $160,000</p>
           
 
           <div>
             
-            <button class="btn btn-primary-content-500 btn-sm">Not Applied</button>
+            <button class="btn btn-base-300 btn-sm">Not Applied</button>
           </div>
-          <p class="text-gray-500">Build cross-platform mobile applications using React Native. Work on products used by millions of users worldwide.</p>
+          <p class="text-gray-500">Monitor and secure cloud infrastructure. Conduct vulnerability assessments and implement advanced security protocols.</p>
            <div class="card-actions justify-start mt-4">
            <button class=" btn border-green-500 btn-sm"><span class="text-green-500">Interview</span></button>
             <button class="btn border-red-500 btn-sm"><span class="text-red-500">Rejected</span></button>
          </div>
          </div>
        </div>
-    </section>
-    <section class="py-4">
-     
+
+
+
+    </div>
+
+
+    <div class="py-4 px-4">
+
         <div class="card bg-base-100 shadow-lg">
             
           <div class="card-body">
             
-          <h2 class="card-title">Mobile First Corp</h2>
+          <h2 class="card-title">BrightPath AI</h2>
           
-          <p class="text-sm text-gray-500">React Native Developer</p>
-          <span class="icon"><i class="fa-regular fa-trash-can"></i></span>
+          <p class="text-sm text-gray-500">Machine Learning Engineer</p>
+          
+          <span class="icon cursor-pointer"><i class="fa-regular fa-trash-can"></i></span>
 
-          <p class="text-gray-500">Remote • Full-time • $130,000 - $175,000</p>
+          <p class="text-gray-500">Remote • Full-time • $125,000 - $170,000</p>
           
 
           <div>
             
-            <button class="btn btn-primary-content-500 btn-sm">Not Applied</button>
+            <button class="btn btn-base-300 btn-sm">Not Applied</button>
           </div>
-          <p class="text-gray-500">Build cross-platform mobile applications using React Native. Work on products used by millions of users worldwide.</p>
+          <p class="text-gray-500">Design and deploy ML models using Python and TensorFlow. Work on AI-driven products impacting global users.</p>
            <div class="card-actions justify-start mt-4">
            <button class=" btn border-green-500 btn-sm"><span class="text-green-500">Interview</span></button>
             <button class="btn border-red-500 btn-sm"><span class="text-red-500">Rejected</span></button>
          </div>
          </div>
        </div>
-    </section>
-    <section class="py-4">
-     
+
+
+
+    </div>
+
+
+    <div class="py-4 px-4">
+
         <div class="card bg-base-100 shadow-lg">
             
           <div class="card-body">
             
-          <h2 class="card-title">Mobile First Corp</h2>
+          <h2 class="card-title">InnovateX Labs</h2>
           
-          <p class="text-sm text-gray-500">React Native Developer</p>
-          <span class="icon"><i class="fa-regular fa-trash-can"></i></span>
+          <p class="text-sm text-gray-500">UI/UX Designer</p>
+          
+          <span class="icon cursor-pointer"><i class="fa-regular fa-trash-can"></i></span>
 
-          <p class="text-gray-500">Remote • Full-time • $130,000 - $175,000</p>
+          <p class="text-gray-500">Remote • Contract • $70,000 - $95,000</p>
           
 
           <div>
             
-            <button class="btn btn-primary-content-500 btn-sm">Not Applied</button>
+            <button class="btn btn-base-300 btn-sm">Not Applied</button>
           </div>
-          <p class="text-gray-500">Build cross-platform mobile applications using React Native. Work on products used by millions of users worldwide.</p>
+          <p class="text-gray-500">Design intuitive and visually appealing interfaces. Create wireframes and prototypes to improve user engagement.</p>
            <div class="card-actions justify-start mt-4">
            <button class=" btn border-green-500 btn-sm"><span class="text-green-500">Interview</span></button>
             <button class="btn border-red-500 btn-sm"><span class="text-red-500">Rejected</span></button>
          </div>
          </div>
        </div>
-    </section>
-    <section class="py-4">
-     
-        <div class="card bg-base-100 shadow-lg">
-            
-          <div class="card-body">
-            
-          <h2 class="card-title">Mobile First Corp</h2>
-          
-          <p class="text-sm text-gray-500">React Native Developer</p>
-          <span class="icon"><i class="fa-regular fa-trash-can"></i></span>
 
-          <p class="text-gray-500">Remote • Full-time • $130,000 - $175,000</p>
-          
 
-          <div>
-            
-            <button class="btn btn-primary-content-500 btn-sm">Not Applied</button>
-          </div>
-          <p class="text-gray-500">Build cross-platform mobile applications using React Native. Work on products used by millions of users worldwide.</p>
-           <div class="card-actions justify-start mt-4">
-           <button class=" btn border-green-500 btn-sm"><span class="text-green-500">Interview</span></button>
-            <button class="btn border-red-500 btn-sm"><span class="text-red-500">Rejected</span></button>
-         </div>
-         </div>
-       </div>
-    </section>
+
+    </div>
+
     
 
 
+
+
+
     
+
+
+    <div id="no-jobs-available" class="no-jobs card bg-base-100 shadow-lg p-8 sm:p-16 m-4 sm:m-12 rounded-xl">
+      <div>
+        <img class="img" src="/jobs.png" alt="">
+      </div>
+      <h2 class="font-bold">No jobs available</h2>
+      <p>Check back soon for new job opportunities</p>
+    </div>
+ 
+ 
+    
+
+    <script src="script.js/machine.js"></script>
 
 </body>
 </html>
