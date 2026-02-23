@@ -12,7 +12,7 @@ const tabRejected = document.getElementById("tab-rejected");
 const jobCountText = document.getElementById("job-count");
 const noJobsBox = document.getElementById("no-jobs-available");
 
-// সব job card select
+// job card select
 const jobCards = document.querySelectorAll(".card.bg-base-100.shadow-lg");
 
 // Job data array
